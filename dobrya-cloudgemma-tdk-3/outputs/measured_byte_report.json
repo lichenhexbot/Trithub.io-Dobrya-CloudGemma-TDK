@@ -1,0 +1,206 @@
+{
+  "asset": "test_room.jpg (Meteor 2-7)",
+  "resolution": "46x46",
+  "total_pixels": 2116,
+  "weights_h_packed_bytes": 6554,
+  "weights_h_zero_skip_pct": 31.27,
+  "format_math_comparison": {
+    "single_channel_radix3_5to1_raw_bytes": 424,
+    "single_channel_binary_2bpp_raw_bytes": 529,
+    "ternary_raw_savings_bytes": 105,
+    "rgb_27color_radix3_5to1_raw_bytes": 1270,
+    "four_channel_full_stack_5to1_raw_bytes": 1693
+  },
+  "channels_measured": [
+    {
+      "channel": "CH1_REX_ON_1CH (Retinex Luma Trits)",
+      "shape": [
+        46,
+        46
+      ],
+      "total_trits": 2116,
+      "raw_5to1_ternary_bytes": 424,
+      "rle_bytes": 568,
+      "zlib_of_5to1_bytes": 373,
+      "zlib_of_rle_bytes": 377,
+      "best_lossless_wire_bytes": 373,
+      "lora_220b_packets_needed": 2,
+      "png_46x46_bytes": 814,
+      "trit_distribution": {
+        "-1": 445,
+        "0": 1020,
+        "+1": 651
+      },
+      "embed_12trit": "--0+0++-++-+",
+      "embed_32trit": "--0+0++-++-+-00-+--+-++++-00----"
+    },
+    {
+      "channel": "CH1_REX_ON_RGB (Retinex 27-Color)",
+      "shape": [
+        46,
+        46,
+        3
+      ],
+      "total_trits": 6348,
+      "raw_5to1_ternary_bytes": 1270,
+      "rle_bytes": 2428,
+      "zlib_of_5to1_bytes": 949,
+      "zlib_of_rle_bytes": 954,
+      "best_lossless_wire_bytes": 949,
+      "lora_220b_packets_needed": 5,
+      "png_46x46_bytes": 1228,
+      "trit_distribution": {
+        "-1": 1343,
+        "0": 2947,
+        "+1": 2058
+      },
+      "embed_12trit": "--0+0++-++-+",
+      "embed_32trit": "--0+0++-++-+-00-+--+-++++-00----"
+    },
+    {
+      "channel": "CH2_REX_OFF_RGB (Direct 27-Color)",
+      "shape": [
+        46,
+        46,
+        3
+      ],
+      "total_trits": 6348,
+      "raw_5to1_ternary_bytes": 1270,
+      "rle_bytes": 2923,
+      "zlib_of_5to1_bytes": 685,
+      "zlib_of_rle_bytes": 642,
+      "best_lossless_wire_bytes": 642,
+      "lora_220b_packets_needed": 3,
+      "png_46x46_bytes": 848,
+      "trit_distribution": {
+        "-1": 2369,
+        "0": 617,
+        "+1": 3362
+      },
+      "embed_12trit": "0--+00+-++--",
+      "embed_32trit": "0--+00+-++-----0+--0-+++-+-0---0"
+    },
+    {
+      "channel": "CH3_MCnn (Male Connectome Mask)",
+      "shape": [
+        46,
+        46
+      ],
+      "total_trits": 2116,
+      "raw_5to1_ternary_bytes": 424,
+      "rle_bytes": 881,
+      "zlib_of_5to1_bytes": 435,
+      "zlib_of_rle_bytes": 495,
+      "best_lossless_wire_bytes": 424,
+      "lora_220b_packets_needed": 2,
+      "png_46x46_bytes": 1101,
+      "trit_distribution": {
+        "-1": 662,
+        "0": 632,
+        "+1": 822
+      },
+      "embed_12trit": "--++000--+0+",
+      "embed_32trit": "--++000--+0++0-+0--+-+00+-------"
+    },
+    {
+      "channel": "CH4_FCnn (Female Connectome Mask)",
+      "shape": [
+        46,
+        46
+      ],
+      "total_trits": 2116,
+      "raw_5to1_ternary_bytes": 424,
+      "rle_bytes": 340,
+      "zlib_of_5to1_bytes": 288,
+      "zlib_of_rle_bytes": 252,
+      "best_lossless_wire_bytes": 252,
+      "lora_220b_packets_needed": 2,
+      "png_46x46_bytes": 640,
+      "trit_distribution": {
+        "-1": 881,
+        "0": 419,
+        "+1": 816
+      },
+      "embed_12trit": "-+0+0+--0-++",
+      "embed_32trit": "-+0+0+--0-+++-++---++0--+00++++-"
+    },
+    {
+      "channel": "FUSED_3LEVEL_TERNARY (Vote {-1,0,+1})",
+      "shape": [
+        46,
+        46
+      ],
+      "total_trits": 2116,
+      "raw_5to1_ternary_bytes": 424,
+      "rle_bytes": 636,
+      "zlib_of_5to1_bytes": 378,
+      "zlib_of_rle_bytes": 399,
+      "best_lossless_wire_bytes": 378,
+      "lora_220b_packets_needed": 2,
+      "png_46x46_bytes": 1185,
+      "trit_distribution": {
+        "-1": 377,
+        "0": 1065,
+        "+1": 674
+      },
+      "embed_12trit": "+--0--0-0++-",
+      "embed_32trit": "+--0--0-0++-+--++--0-+00++0----0"
+    }
+  ],
+  "fused_4way_2bpp_measured": {
+    "format": "4-level binary (2 bits/pixel)",
+    "raw_2bpp_bytes": 529,
+    "rle_bytes": 817,
+    "zlib_of_raw_bytes": 484,
+    "zlib_of_rle_bytes": 510,
+    "best_lossless_wire_bytes": 484,
+    "lora_220b_packets_needed": 3,
+    "png_46x46_bytes": 1185,
+    "calling_card_png_46x46_bytes": 1646,
+    "embed_12trit": "+--0--0-0++-",
+    "embed_32trit": "+--0--0-0++-+--++--0-+00++0----0"
+  },
+  "embedding_divergence_out_of_128_trits": {
+    "REX_ON_vs_REX_OFF": 45,
+    "MCnn_vs_FCnn": 71,
+    "REX_ON_vs_MCnn": 62,
+    "REX_ON_vs_FCnn": 81
+  },
+  "saved_files": {
+    "ch1_rex_on_1ch": {
+      "native_46x46": "ch1_rex_on_1ch_46x46.png",
+      "nn_460x460": "ch1_rex_on_1ch_460x460_nn.png",
+      "png_bytes_46x46": 814
+    },
+    "ch1_rex_on_rgb": {
+      "native_46x46": "ch1_rex_on_rgb_46x46.png",
+      "nn_460x460": "ch1_rex_on_rgb_460x460_nn.png",
+      "png_bytes_46x46": 1228
+    },
+    "ch2_rex_off_rgb": {
+      "native_46x46": "ch2_rex_off_rgb_46x46.png",
+      "nn_460x460": "ch2_rex_off_rgb_460x460_nn.png",
+      "png_bytes_46x46": 848
+    },
+    "ch3_mcnn": {
+      "native_46x46": "ch3_mcnn_46x46.png",
+      "nn_460x460": "ch3_mcnn_460x460_nn.png",
+      "png_bytes_46x46": 1101
+    },
+    "ch4_fcnn": {
+      "native_46x46": "ch4_fcnn_46x46.png",
+      "nn_460x460": "ch4_fcnn_460x460_nn.png",
+      "png_bytes_46x46": 640
+    },
+    "fused_4way_2bpp": {
+      "native_46x46": "fused_4way_2bpp_46x46.png",
+      "nn_460x460": "fused_4way_2bpp_460x460_nn.png",
+      "png_bytes_46x46": 1185
+    },
+    "calling_card_demoscene": {
+      "native_46x46": "calling_card_demoscene_46x46.png",
+      "nn_460x460": "calling_card_demoscene_460x460_nn.png",
+      "png_bytes_46x46": 1646
+    }
+  }
+}
