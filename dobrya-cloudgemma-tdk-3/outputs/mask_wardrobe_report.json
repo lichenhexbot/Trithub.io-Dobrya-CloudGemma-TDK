@@ -1,0 +1,65 @@
+{
+  "fpga_header": {
+    "mcnn_mask_bytes": 424,
+    "fcnn_mask_bytes": 424,
+    "total_bsram_bytes": 848
+  },
+  "presets": [
+    {
+      "preset": "DROSOPHILA_CANONICAL",
+      "description": "Classic male dorsal-frontal acute zone ('love spot') + female wide-field chromatic opponency.",
+      "mcnn_raw_5to1_bytes": 424,
+      "mcnn_best_wire_bytes": 424,
+      "fcnn_raw_5to1_bytes": 424,
+      "fcnn_best_wire_bytes": 252,
+      "fused_2bpp_raw_bytes": 529,
+      "fused_2bpp_best_wire_bytes": 483,
+      "mcnn_vs_fcnn_flipped_of_128": 75,
+      "mcnn_12trit": "--++0-00-+0+",
+      "fcnn_12trit": "-+0+0+--0-++",
+      "fused_12trit": "+--0--0-0++-"
+    },
+    {
+      "preset": "HORIZON_HUNTER",
+      "description": "Upper-limb acuity tilt for razor-sharp stratospheric horizon/debris lock + deep cloud coherence.",
+      "mcnn_raw_5to1_bytes": 424,
+      "mcnn_best_wire_bytes": 424,
+      "fcnn_raw_5to1_bytes": 424,
+      "fcnn_best_wire_bytes": 224,
+      "fused_2bpp_raw_bytes": 529,
+      "fused_2bpp_best_wire_bytes": 484,
+      "mcnn_vs_fcnn_flipped_of_128": 72,
+      "mcnn_12trit": "--0+000--+0+",
+      "fcnn_12trit": "-+-+0+----++",
+      "fused_12trit": "+--0-00-0+0-"
+    },
+    {
+      "preset": "SOLAR_PYRAMID_SPIN",
+      "description": "Rotation-invariant ommatidial ring mask designed for a spinning stratospheric solar pyramid.",
+      "mcnn_raw_5to1_bytes": 424,
+      "mcnn_best_wire_bytes": 424,
+      "fcnn_raw_5to1_bytes": 424,
+      "fcnn_best_wire_bytes": 223,
+      "fused_2bpp_raw_bytes": 529,
+      "fused_2bpp_best_wire_bytes": 491,
+      "mcnn_vs_fcnn_flipped_of_128": 65,
+      "mcnn_12trit": "--++00---+0+",
+      "fcnn_12trit": "-+-+0+----++",
+      "fused_12trit": "+--+-00-0+0-"
+    },
+    {
+      "preset": "ZERO_MULTIPLY_FPGA",
+      "description": "Multiplier-free Tang Nano 20K mode: spatial sensitivity masks quantized to pure {-1,0,+1} (424 B each).",
+      "mcnn_raw_5to1_bytes": 424,
+      "mcnn_best_wire_bytes": 424,
+      "fcnn_raw_5to1_bytes": 424,
+      "fcnn_best_wire_bytes": 312,
+      "fused_2bpp_raw_bytes": 529,
+      "fused_2bpp_best_wire_bytes": 486,
+      "mcnn_vs_fcnn_flipped_of_128": 71,
+      "mcnn_12trit": "---++++0-+-+",
+      "fcnn_12trit": "-+0+0+-0--++",
+      "fused_12trit": "0-00--0-0+0-"
+    }
+  ]
+}

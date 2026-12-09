@@ -62,11 +62,30 @@ High-altitude balloonists already transmit images over LoRa using **SSDV** (poin
 
 ---
 
+## Connectome Mask Wardrobe (`connectome_masks.py` & `mask_lab.html`)
+
+Four biologically inspired + FPGA-quantized `MCnn` / `FCnn` presets measured on `test_room.jpg` (`46×46` nearest-neighbor):
+
+![Dobrya TDK-3 Connectome Mask Wardrobe](outputs/mask_wardrobe_measured.png)
+
+| Preset | `MCnn` Wire (`424 B` raw) | `FCnn` Wire (`424 B` raw) | Fused 2-bpp Wire (`529 B` raw) | `MCnn` vs. `FCnn` Flips (`weights.h`) | Fused 12-Trit | Notes |
+| :--- | :---: | :---: | :---: | :---: | :--- | :--- |
+| **`DROSOPHILA_CANONICAL`** | 424 B | 252 B | 483 B | **75 / 128** | `+--0--0-0++-` | Classic male dorsal-frontal acute zone + female wide-field chromatic |
+| **`HORIZON_HUNTER`** | 424 B | 224 B | 484 B | **72 / 128** | `+--0-00-0+0-` | Upper-limb acuity tilt for horizon/debris lock |
+| **`SOLAR_PYRAMID_SPIN`** | 424 B | **223 B** | 491 B | **65 / 128** | `+--+-00-0+0-` | Rotation-invariant ommatidial ring for spinning solar pyramid |
+| **`ZERO_MULTIPLY_FPGA`** | 424 B | 312 B | 486 B | **71 / 128** | `0-00--0-0+0-` | Quantized `{-1,0,+1}` masks exported to `connectome_masks.h` (**848 B total BSRAM**, zero multipliers) |
+
+- **Hardware Export:** `connectome_masks.h` packs both `46×46` spatial sensitivity masks at 5 trits/byte (**424 B × 2 = 848 B total**), mapping `{-1, 0, +1}` to `{0.5×, 1.0×, 1.5×}` via pure bit-shift add/sub on Tang Nano 20K / RP2350B.
+- **Interactive Browser Lab:** Open `mask_lab.html` in any browser (or via GitHub Pages) to tune `MCnn`, `FCnn`, fusion weights, and Demoscene HUD fields live on Meteor 2-7 or any uploaded photo and export `46×46` PNGs or `connectome_masks.h`.
+
+---
+
 ## Reproduce Locally
 
 ```bash
 cd dobrya-cloudgemma-tdk-3
 python3 rex_4way_connectome.py
+python3 connectome_masks.py
 ```
 
 All native `46×46` PNGs, `460×460` nearest-neighbor inspection copies, the 6-panel measured contact sheet, and `measured_byte_report.json` are written to `outputs/`.
